@@ -1,0 +1,76 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// wahlenbergia-gloriosa runtime actuation. Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+// Plan herb. Clips: CalmBreezeFoliarSway GustCanopyBend RootSlopeStrataSettle SeasonalFlushBloom
+// Basal datum y=0. Subterranean roots or mycelium stay below the collar. Non-violent.
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
+    return {
+        entity_iri: "https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa",
+        domain: "biosphere",
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "rest_alert",
+        body_plan: "herb",
+        wavelength_nm: 460.0,
+        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
+        non_violent: true
+    };
+}
+
+pure fn on_tick(speed_ms: f64, time_s: f64, wind_ms: f64) {
+    let two_pi = 6.283185307179586;
+    let sway = clamp(wind_ms, 0.0, 16.0) * 0.03 * math.sin(two_pi * 0.35 * time_s);
+    let bloom = 0.5 + 0.5 * math.sin(two_pi * 0.05 * time_s);
+    let glow = 0.00 * (0.5 + 0.5 * math.sin(two_pi * 0.2 * time_s));
+    let hinge = 0.5 + 0.5 * math.sin(two_pi * 1.5 * time_s);
+    return {
+        morph_wind_sway: sway,
+        morph_bloom_or_turgor: bloom,
+        morph_nocturnal_glow: glow,
+        morph_labellum_hinge: hinge,
+        clip_weight_rest: 1.0 - clamp(wind_ms / 8.0, 0.0, 1.0),
+        unused_speed: speed_ms
+    };
+}
+
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let proximity = if distance_m < 12.0 { 1.0 } else { 0.0 };
+    return {
+        trigger_id: trigger_id,
+        proximity_wake: proximity,
+        named_triggers: "trigger_wind_field_gust trigger_seasonal_phenology_bloom trigger_pollinator_visit trigger_inspect_specimen",
+        pollinator_or_glow: proximity,
+        non_violent: true
+    };
+}
+
+pure fn on_macro(macro_id: f64, season_01: f64) {
+    return {
+        macro_id: macro_id,
+        season_01: clamp(season_01, 0.0, 1.0),
+        phenology_or_night: clamp(season_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(moisture_01: f64, visitors: f64) {
+    return {
+        entity_iri: "https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa",
+        asset_class: "herb",
+        load_01: clamp(moisture_01, 0.0, 1.0),
+        visitor_count: visitors,
+        summary: "wahlenbergia-gloriosa datum y=0; triggers trigger_wind_field_gust trigger_seasonal_phenology_bloom trigger_pollinator_visit trigger_inspect_specimen"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2024.0);
+let sample_tick = on_tick(0.0, 1.2, 2.5);
+let sample_trigger = on_trigger(1.0, 6.0);
+let sample_macro = on_macro(1.0, 0.7);
+let sample_summary = summarize_observation(0.5, 1.0);

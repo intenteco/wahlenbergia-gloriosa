@@ -1,0 +1,256 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa",
+  "slug": "wahlenbergia-gloriosa",
+  "title": "Royal Bluebell",
+  "source_repo": "eco-intent",
+  "asset_class": "flora",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -0.1757,
+      0.0,
+      -0.17523
+    ],
+    "aabb_max_m": [
+      0.18533,
+      0.25689,
+      0.18588
+    ],
+    "bounding_sphere_m": 0.26,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": false
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/wahlenbergia-gloriosa-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/wahlenbergia-gloriosa.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "capsule",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": null,
+      "not_applicable_reason": "Non-occluder asset_class=flora",
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/wahlenbergia-gloriosa-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "kinematic_articulated",
+      "mass_kg": 0.02,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_flora",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 22.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 40,
+      "root_joint_index": 0
+    },
+    "ik_targets": [
+      {
+        "id": "ik_ground_contact",
+        "mode": "terrain_plant"
+      }
+    ],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "CalmBreezeFoliarSway",
+      "clips": {
+        "CalmBreezeFoliarSway": {
+          "duration_s": 2.4,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "GustCanopyBend": {
+          "duration_s": 2.4,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "RootSlopeStrataSettle": {
+          "duration_s": 2.4,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "SeasonalFlushBloom": {
+          "duration_s": 2.4,
+          "looping": true,
+          "stride_m": 0.0
+        }
+      }
+    },
+    "not_applicable_reason": null
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trigger_wind_field_gust",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "phenology_pollinator_or_glow"
+      },
+      {
+        "id": "trigger_seasonal_phenology_bloom",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "phenology_pollinator_or_glow"
+      },
+      {
+        "id": "trigger_pollinator_visit",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "phenology_pollinator_or_glow"
+      },
+      {
+        "id": "trigger_inspect_specimen",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "phenology_pollinator_or_glow"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "ecopunk:RootOrMycelium",
+        "id": "socket_root_or_mycelium",
+        "max_concurrent": 4
+      },
+      {
+        "affordance_iri": "ecopunk:PollinatorOrSubstrate",
+        "id": "socket_pollinator_or_substrate",
+        "max_concurrent": 6
+      },
+      {
+        "affordance_iri": "ecopunk:InflorescenceOrCap",
+        "id": "socket_inflorescence_or_cap",
+        "max_concurrent": 4
+      },
+      {
+        "affordance_iri": "ecopunk:InspectableSpecimen",
+        "id": "socket_inspect",
+        "max_concurrent": 4
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/wahlenbergia-gloriosa-albedo.png",
+      "normal": "dist/wahlenbergia-gloriosa-normal.png",
+      "orm": "dist/wahlenbergia-gloriosa-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.rustle_or_soft_body",
+          "entry": "dist/wahlenbergia-gloriosa-cue.qac",
+          "loudness_db_1m": 42.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/wahlenbergia-gloriosa-field.emf",
+      "m64_entry": "dist/wahlenbergia-gloriosa-substrate.m64"
+    },
+    "wavelength_nm": 460.0
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2013,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/taxon.q42"
+    }
+  }
+}

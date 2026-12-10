@@ -1,0 +1,23 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa> a eco:FloraSpecimen ;
+    dct:title "Royal Bluebell" ;
+    dwc:scientificName "Wahlenbergia gloriosa" ;
+    dwc:vernacularName "Royal bluebell" ;
+    dwc:kingdom "Plantae" ;
+    dwc:order "Asterales" ;
+    dwc:family "Campanulaceae" ;
+    eco:bodyPlan "herb" ;
+    eco:adultHeightM "0.25"^^xsd:decimal ;
+    eco:adultMassKg "0.02"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:subterraneanNetwork true ;
+    eco:nonViolent true ;
+    eco:wavelengthNm "460.0"^^xsd:decimal ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa#socket_root_or_mycelium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa#socket_pollinator_or_substrate> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa#socket_inflorescence_or_cap> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa#socket_inspect> .

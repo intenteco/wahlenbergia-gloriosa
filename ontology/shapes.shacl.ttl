@@ -1,0 +1,10 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa#SpecimenShape> a sh:NodeShape ;
+    sh:targetNode <https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa> ;
+    sh:property [ sh:path eco:adultHeightM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path eco:bodyPlan ; sh:minCount 1 ] ;
+    sh:property [ sh:path eco:groundContact ; sh:minCount 1 ] ;
+    sh:property [ sh:path eco:nonViolent ; sh:minCount 1 ] .
