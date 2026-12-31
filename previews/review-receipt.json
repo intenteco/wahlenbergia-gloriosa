@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 207552,
-    "path": "\\\\?\\C:\\github\\eco-intent\\wahlenbergia-gloriosa\\dist\\wahlenbergia-gloriosa.10d",
+    "path": "\\/?/<workspace>/eco-intent/wahlenbergia-gloriosa/dist/wahlenbergia-gloriosa.10d",
     "sha256": "fa798afe9dc555205b5f8f2bc4691572cbfa9d6919c804ebe946b012a30b4b21"
   },
   "textures": {

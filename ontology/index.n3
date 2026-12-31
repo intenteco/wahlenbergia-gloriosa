@@ -1,6 +1,13 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa> a eco:FloraSpecimen ;
-    dct:title "Royal Bluebell" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa#taxon> .
+taxon:wahlenbergia-gloriosa-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Wahlenbergia gloriosa Lothian Package Index"@en ;
+    dct:subject taxon:wahlenbergia-gloriosa ;
+    q42:bundlePath "dist/wahlenbergia-gloriosa.hmc" ;
+    q42:primaryContainer "dist/wahlenbergia-gloriosa-pbr.10d" ;
+    q42:impostorAtlas "dist/wahlenbergia-gloriosa.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .

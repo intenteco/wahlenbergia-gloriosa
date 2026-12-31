@@ -1,38 +1,77 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa"
-"@type": "HypermediaAssetManifest"
-name: "wahlenbergia-gloriosa"
-slug: "wahlenbergia-gloriosa"
-title: "Royal Bluebell"
-domain: "biosphere"
+---
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entity/taxa/wahlenbergia-gloriosa
+'@type': HypermediaAssetManifest
+name: wahlenbergia-gloriosa
+slug: wahlenbergia-gloriosa
+title: Royal Bluebell
+domain: biosphere
 fiction: false
 export_ai_tools: true
-dcterms:title: "Royal Bluebell"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Royal Bluebell
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons (PC-PAYDOWN-1.0) and UDHR Article 27(2) / ICESCR
+    Article 15(1)(c)
   moral_rights_protected: true
+  human_agency_custody: natural_person_author_stewardship
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: continuum_contact_ground_or_plinth_m64
+  L1: skl2_articulated_joint_tree
+  L2: soft_tissue_or_mechanism_mrp1
+  L3: material_chemistry_bsdf
+  L4: cellular_or_service_hygiene_layer
+  L5: ecological_or_civic_socket_graph
+  L6_QuantumPhysics: principled_bsdf_photonic_pbr_and_emf_coupling
 artifacts:
-  hmc: "dist/wahlenbergia-gloriosa.hmc"
-  primary_10d: "dist/wahlenbergia-gloriosa-pbr.10d"
-  gtop_q42: "dist/wahlenbergia-gloriosa-gtop.q42"
-  lore_q42: "dist/taxon.q42"
+  hmc: dist/wahlenbergia-gloriosa.hmc
+  primary_10d: dist/wahlenbergia-gloriosa-pbr.10d
+  impostor: dist/wahlenbergia-gloriosa.impo
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
+  custodianship_n3: source/custodianship.n3
+  derivatives:
+    film: dist/derivatives/wahlenbergia-gloriosa-film-h5.10d
+    game: dist/derivatives/wahlenbergia-gloriosa-game-h4-slim.10d
+    cartoon: dist/derivatives/wahlenbergia-gloriosa-cartoon.10d
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M0
 provenance:
-  was_derived_from: "urn:sha256:5c735520daa71f5f5bbeaf4d36be71eabf8fca21e26b248abd45d9951e813939"
-  pre_upgrade_sha256: "5c735520daa71f5f5bbeaf4d36be71eabf8fca21e26b248abd45d9951e813939"
+  was_derived_from: urn:sha256:5c735520daa71f5f5bbeaf4d36be71eabf8fca21e26b248abd45d9951e813939
+  pre_upgrade_sha256: 5c735520daa71f5f5bbeaf4d36be71eabf8fca21e26b248abd45d9951e813939
+spatial_boundaries:
+  aabb_min_m:
+  - -0.1258
+  - 0.0
+  - -0.0671
+  aabb_max_m:
+  - 0.2358
+  - 0.22
+  - 0.2655
+  coordinate_frame: right_handed_y_up_meters
+'@context':
+  '@vocab': https://ns.civics.au/schema/q42#
+  q42: https://ns.civics.au/schema/q42#
+  eco: https://ns.civics.au/ontology/biosphere#
+  dcterms: http://purl.org/dc/terms/
+schema_version: yaml-ld-q42/v2
+license_policy: PC-PAYDOWN-1.0
+epistemic_class: EMPIRICAL
+embodiment_mode: holographic_10d_v2
+domain_guild: flora
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW

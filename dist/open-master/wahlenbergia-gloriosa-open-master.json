@@ -1,0 +1,246 @@
+{
+  "schema": "webizen.open-master/v1",
+  "taxon_iri": "https://ns.civics.au/entity/taxa/wahlenbergia-gloriosa",
+  "scientific_name": "Wahlenbergia gloriosa Lothian",
+  "guild": "flora",
+  "source_note": "promoted verified neural-10d-v2 40k-tri mesh + 2048->1024 PBR atlas (Zlib KTX2)",
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "mesh": {
+    "vertices": 24940,
+    "triangles": 40000,
+    "min_y_m": 0.0,
+    "extents_m": [
+      0.3616,
+      0.22,
+      0.3326
+    ]
+  },
+  "skeletal_ibms": [
+    {
+      "name": "root_collar",
+      "index": 0,
+      "parent": null,
+      "position_m": [
+        0.055,
+        0.0044,
+        0.09918
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.055,
+        -0.0044,
+        -0.09918,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_lower",
+      "index": 1,
+      "parent": 0,
+      "position_m": [
+        0.055,
+        0.0616,
+        0.09918
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.055,
+        -0.0616,
+        -0.09918,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_mid",
+      "index": 2,
+      "parent": 1,
+      "position_m": [
+        0.055,
+        0.1188,
+        0.09918
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.055,
+        -0.1188,
+        -0.09918,
+        1.0
+      ]
+    },
+    {
+      "name": "crown_hub",
+      "index": 3,
+      "parent": 2,
+      "position_m": [
+        0.055,
+        0.1716,
+        0.09918
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.055,
+        -0.1716,
+        -0.09918,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_ne",
+      "index": 4,
+      "parent": 3,
+      "position_m": [
+        0.14901,
+        0.1848,
+        0.17901
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.14901,
+        -0.1848,
+        -0.17901,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_nw",
+      "index": 5,
+      "parent": 3,
+      "position_m": [
+        -0.03902,
+        0.1848,
+        0.17901
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.03902,
+        -0.1848,
+        -0.17901,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_se",
+      "index": 6,
+      "parent": 3,
+      "position_m": [
+        0.14901,
+        0.176,
+        0.01934
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.14901,
+        -0.176,
+        -0.01934,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_sw",
+      "index": 7,
+      "parent": 3,
+      "position_m": [
+        -0.03902,
+        0.176,
+        0.01934
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.03902,
+        -0.176,
+        -0.01934,
+        1.0
+      ]
+    }
+  ],
+  "primary_10d_sha256": "62c3590dc6d8b62bb39f0d04855eb382270f3c65a8dc41a8f13413bf4ee6b8bf"
+}

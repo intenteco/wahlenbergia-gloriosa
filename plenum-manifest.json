@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/wahlenbergia-gloriosa",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/wahlenbergia-gloriosa",
   "slug": "wahlenbergia-gloriosa",
   "title": "Royal Bluebell",
   "source_repo": "eco-intent",
