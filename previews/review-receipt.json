@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1409280,
-    "path": "\\\\?\\C:\\github\\eco-intent\\wahlenbergia-gloriosa\\dist\\wahlenbergia-gloriosa-pbr.10d",
+    "path": "wahlenbergia-gloriosa/dist/wahlenbergia-gloriosa-pbr.10d",
     "sha256": "ff43cd1e088e7d0a2993e3a58c2c13fc76e2b7cb603b0079b4a6a589d891766f"
   },
   "textures": {
     "asset_key": "outputs/wahlenbergia-gloriosa-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\wahlenbergia-gloriosa\\dist\\wahlenbergia-gloriosa.hmc",
+    "hmc_path": "wahlenbergia-gloriosa/dist/wahlenbergia-gloriosa.hmc",
     "hmc_sha256": "2a72a079720e26892120f75c8b1a2eba3aaed7e5d2cebbb83dd4dc013497184e",
     "requested": 2,
     "resident": 2
