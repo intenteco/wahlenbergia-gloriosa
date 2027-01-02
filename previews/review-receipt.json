@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 2.84173321723938,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1409280,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_wahlenbergia-gloriosa__8m7mlph\\wahlenbergia-gloriosa-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\wahlenbergia-gloriosa\\dist\\wahlenbergia-gloriosa-pbr.10d",
     "sha256": "ff43cd1e088e7d0a2993e3a58c2c13fc76e2b7cb603b0079b4a6a589d891766f"
   },
   "textures": {
     "asset_key": "outputs/wahlenbergia-gloriosa-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_wahlenbergia-gloriosa__8m7mlph\\stage\\wahlenbergia-gloriosa.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\wahlenbergia-gloriosa\\dist\\wahlenbergia-gloriosa.hmc",
     "hmc_sha256": "2a72a079720e26892120f75c8b1a2eba3aaed7e5d2cebbb83dd4dc013497184e",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4789838,
+      "bytes": 686196,
       "camera_distance_applied": 2.84173321723938,
       "camera_distance_requested": 2.84173321723938,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "daa17c6f8fa1586c0fed264f73f004e0cb9e884249d806e937af31703b756a68",
-      "width": 2048
+      "height": 768,
+      "sha256": "383e27c82e33796a861d804f01a43ad917bc8c4e7368a595823822c193c1e1c8",
+      "width": 768
     },
     {
-      "bytes": 4797008,
+      "bytes": 690291,
       "camera_distance_applied": 2.84173321723938,
       "camera_distance_requested": 2.84173321723938,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "1009812298c36e407ab3316a3d662df9c4421ca88bab32393de28d9e3bf8e78d",
-      "width": 2048
+      "height": 768,
+      "sha256": "737fc479da454138c96fea94087fb26659ce2c95135e6561e338a8cbcb6b64b8",
+      "width": 768
     },
     {
-      "bytes": 4794954,
+      "bytes": 688439,
       "camera_distance_applied": 2.84173321723938,
       "camera_distance_requested": 2.84173321723938,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "73d1f28e22e9afa6a1911cde9b35a4b9316d9a39f6b0ffa274c8bef6823a8267",
-      "width": 2048
+      "height": 768,
+      "sha256": "0986ec9c1364e25fc687bf1b65a4ff19ceb7a272ec0d1271da0e87f01d89be9f",
+      "width": 768
     }
   ]
 }
